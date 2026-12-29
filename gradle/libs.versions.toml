@@ -1,0 +1,27 @@
+[versions]
+agp = "8.13.2"
+core = "1.17.0"
+appcompat = "1.7.1"
+material = "1.13.0"
+constraintlayout = "2.2.1"
+retrofit = "2.9.0"
+okhttp = "4.12.0"
+unityAds = "4.12.1"
+
+[libraries]
+androidx-core = { module = "androidx.core:core", version.ref = "core" }
+androidx-appcompat = { module = "androidx.appcompat:appcompat", version.ref = "appcompat" }
+material = { module = "com.google.android.material:material", version.ref = "material" }
+androidx-constraintlayout = { module = "androidx.constraintlayout:constraintlayout", version.ref = "constraintlayout" }
+
+# Netwurk & JSON-parsing foar de TikTok API
+retrofit = { module = "com.squareup.retrofit2:retrofit", version.ref = "retrofit" }
+retrofit-converter-gson = { module = "com.squareup.retrofit2:converter-gson", version.ref = "retrofit" }
+okhttp = { module = "com.squareup.okhttp3:okhttp", version.ref = "okhttp" }
+
+# Unity Ads SDK
+unity-ads = { module = "com.unity3d.ads:unity-ads", version.ref = "unityAds" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+android-library = { id = "com.android.library", version.ref = "agp" }
